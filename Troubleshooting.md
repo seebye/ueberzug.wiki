@@ -1,3 +1,13 @@
+# Images appear on the wrong terminal window  
+
+This is intended behavior which in my opinion should be obvious to everyone who studied computer science.  
+Ueberzug deals with undecidable problems and therefore it is not possible to make a correct decision for all elements of the set of all buildable programs.  
+E.g. for the problem of figuring out which pseudo tty is presented on which window: ueberzug only makes a correct decision if the terminal emulator uses one process per window.  
+E.g. (at the time of writing this) for the gnome-terminal every window belongs to the gnome-terminal-server process. Therefore the gnome-terminal is not supported.  
+Kitty and urxvt allows you to configure whether it should use a daemon mode or not.  
+
+related: https://github.com/ranger/ranger/issues/2393#issuecomment-879376729
+
 # Images suddendly disappear  
 
 Some projects do not note the pid of ueberzug for their cleanup routine.  
