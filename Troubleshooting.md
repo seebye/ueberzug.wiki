@@ -2,11 +2,23 @@
 
 This is intended behavior which in my opinion should be obvious to everyone who studied computer science.  
 Ueberzug deals with undecidable problems and therefore it is not possible to make a correct decision for all elements of the set of all buildable programs.  
-E.g. for the problem of figuring out which pseudo tty is presented on which window: ueberzug only makes a correct decision if the terminal emulator uses one process per window.  
-E.g. (at the time of writing this) for the gnome-terminal every window belongs to the gnome-terminal-server process. Therefore the gnome-terminal is not supported.  
-Kitty and urxvt allows you to configure whether it should use a daemon mode or not.  
+If you don't know what a undecidable program is you can read it on [wikipedia](https://en.wikipedia.org/wiki/Undecidable_problem).  
+You can also easily find lecture notes of universities by searching for common terms like "theorem of rice".  
 
-related: https://github.com/ranger/ranger/issues/2393#issuecomment-879376729
+Some examples:  
+- for the problem of figuring out which pseudo tty is presented on which window: ueberzug only makes a correct decision if the terminal emulator uses one process per window.  
+- for ueberzug 18.1.9 it is also necessary for the process to expose the pid on the window via the x11 property "_NET_WM_PID"  
+- for ueberzug 18.1.9 it is also necessary for the window to be a child window of the root window  
+
+Some examples of incompatible terminal emulators.  
+E.g. (at the time of writing this) for the gnome-terminal every window belongs to the gnome-terminal-server process. Therefore the gnome-terminal is not supported.  
+Kitty and urxvt allows you to configure whether it should use a daemon mode or not, so it depends on your settings whether they are compatible or not.  
+
+related:  
+- https://github.com/ranger/ranger/issues/2393#issuecomment-879376729  
+- https://github.com/ranger/ranger/issues/1736#issuecomment-734227621  
+- https://github.com/ranger/ranger/issues/1856#issuecomment-590767699  
+- https://github.com/ranger/ranger/issues/1696#issuecomment-532891246  
 
 # Images suddendly disappear  
 
