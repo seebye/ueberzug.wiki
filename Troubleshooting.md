@@ -2,7 +2,7 @@
 
 This is intended behavior which in my opinion should be obvious to everyone who studied computer science.  
 Ueberzug deals with undecidable problems and therefore it is not possible to make a correct decision for all elements of the set of all buildable programs.  
-If you don't know what a undecidable program is you can read it on [wikipedia](https://en.wikipedia.org/wiki/Undecidable_problem).  
+If you don't know what an undecidable problem is you can read it on [wikipedia](https://en.wikipedia.org/wiki/Undecidable_problem).  
 You can also easily find lecture notes of universities by searching for common terms like "theorem of rice".  
 
 Some examples:  
