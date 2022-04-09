@@ -1,5 +1,1 @@
-# Examples
-
-- Neovim lua: [(1)](https://github.com/seebye/ueberzug/issues/110#issuecomment-677931979) or
-          [(2)](https://github.com/heapslip/vimage.nvim/blob/master/lua/vimage/ueberzug.lua)  
-  Note: This code snippet can be improved by starting ueberzug in the neovim lua code instead of using a fifo and a wrapper script.  
+[Open the code examples page](https://github.com/seebye/ueberzug/wiki/Code-Examples/86867c8b6aac36e474f114979a429aedd0e2fe2f)
